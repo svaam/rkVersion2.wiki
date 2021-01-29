@@ -8,3 +8,5 @@ Following Modules Implemented:
 * Product Page.
 * Contact Us.
 * About Us.
+
+Added the lazy-loading feature, now loading the admin module only when user opens the admin panel.
